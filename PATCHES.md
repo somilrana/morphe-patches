@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.1** (`dev`) · **2 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -18,4 +18,4 @@
 
 | Patch | Details |
 |---|---|
-| **Remove text selection menu entry** | Removes the app's integration from Android's text selection context menu (PROCESS_TEXT). |
+| **Hide from Android context menu** | Removes app integration from the Android text selection context menu. |
