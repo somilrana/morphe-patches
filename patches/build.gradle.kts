@@ -15,7 +15,7 @@ group = "app.somilrana"
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "Somil Patches"
+        name = "Somil's Patches"
         description = "Universal Morphe patches"
         source = "git@github.com:somilrana/morphe-patches.git"
         author = "somilrana"
