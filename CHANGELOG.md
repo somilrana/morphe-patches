@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/somilrana/morphe-patches/compare/v1.0.1...v1.0.2) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* updated name. ([a308d90](https://github.com/somilrana/morphe-patches/commit/a308d9071ecbfeb211865f51c6e3d907c34b52fd))
+
 ## [1.0.1](https://github.com/somilrana/morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-16)
 
 ### 🐛 Bug Fixes
