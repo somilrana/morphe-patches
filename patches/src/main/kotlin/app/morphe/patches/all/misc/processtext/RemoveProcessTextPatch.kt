@@ -8,8 +8,8 @@ private const val PROCESS_TEXT_ACTION = "android.intent.action.PROCESS_TEXT"
 
 @Suppress("unused")
 val removeProcessTextPatch = resourcePatch(
-    name = "Remove text selection menu entry",
-    description = "Removes the app's integration from Android's text selection context menu (PROCESS_TEXT).",
+    name = "Hide from Android context menu",
+    description = "Removes app integration from the Android text selection context menu.",
     default = false,
 ) {
     execute {
