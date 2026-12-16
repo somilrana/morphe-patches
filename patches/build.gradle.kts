@@ -16,11 +16,11 @@ patches {
     // TODO: Update this section with your project details.
     about {
         name = "Morphe Patches"
-        description = "Custom universal Morphe patches"
-        source = "git@github.com:somilrana/morphe-patch.git"
+        description = "Universal Morphe patches"
+        source = "git@github.com:somilrana/morphe-patches.git"
         author = "somilrana"
         contact = "na"
-        website = "https://github.com/somilrana/morphe-patch"
+        website = "https://github.com/somilrana/morphe-patches"
         license = "GPLv3"
     }
 }
