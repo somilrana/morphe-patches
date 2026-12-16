@@ -10,6 +10,7 @@ private const val PROCESS_TEXT_ACTION = "android.intent.action.PROCESS_TEXT"
 val removeProcessTextPatch = resourcePatch(
     name = "Remove text selection menu entry",
     description = "Removes the app's integration from Android's text selection context menu (PROCESS_TEXT).",
+    default = false,
 ) {
     execute {
         document("AndroidManifest.xml").use { document ->
